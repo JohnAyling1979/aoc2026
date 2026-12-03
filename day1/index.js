@@ -38,11 +38,11 @@ const part2 = (data) => {
 // Test 1
 console.log(part1(sample) === 186276);
 
-// Day 1
+// Part 1
 console.log(part1(data));
 
 // Test 2
 console.log(part2(sample) === 193050);
 
-// Day 2
+// Part 2
 console.log(part2(data));
